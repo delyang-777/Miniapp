@@ -1,0 +1,15 @@
+/* Make menu button icon white */
+ion-menu-button::part(icon) {
+  color: rgb(240, 227, 231);
+}
+
+/* Make back button icon white */
+ion-back-button::part(icon) {
+  color: white;
+}
+
+/* Optional: also make menu/back text white if ever shown */
+ion-back-button::part(text), 
+ion-menu-button::part(text) {
+  color: white;
+}

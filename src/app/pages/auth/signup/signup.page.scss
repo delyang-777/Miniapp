@@ -1,0 +1,56 @@
+.signup-background {
+  background-color: #ffffff;
+}
+
+/* Logo Container */
+.logo-container {
+  margin-top: 24px;
+  margin-bottom: 10px;
+
+  .snsu-logo {
+    width: 120px;
+    height: auto;
+  }
+}
+
+/* Welcome Text */
+.welcome-text {
+  color: #ffffff; /* White text */
+  font-weight: bold;
+  font-size: 24px;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+/* Signup Card */
+.signup-card {
+  background-color: #ded9d9;
+  color: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(219, 214, 214, 0.2);
+  padding: 16px;
+}
+
+/* Labels and Inputs */
+ion-label {
+  color: #c0b8b8;
+  font-weight: 600;
+}
+
+ion-input {
+  color: #ece4e4;
+}
+
+/* Button Styling */
+ion-button {
+  color: #e1dede !important; /* White text */
+  --color: #ffffff !important; /* Ionic color variable override */
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Ensure text color inside shadow DOM */
+ion-button::part(native) {
+  color: #ffffff !important;
+}

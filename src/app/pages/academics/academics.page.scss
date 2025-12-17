@@ -1,0 +1,18 @@
+ion-item {
+  --background: #222; /* Dark background */
+  --color: #fff;      /* Make text white */
+  border-radius: 8px;
+}
+
+
+ion-icon {
+  color: #fff; /* Make icons white */
+}
+
+ion-menu-button::part(icon),
+ion-back-button::part(icon) {
+  color: white;
+}
+
+
+
